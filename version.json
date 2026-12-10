@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://SEU-USUARIO.github.io/ifood-compensa-ota/app-debug.apk",
+  "changelog": "Primeira versão do iFood Compensa.",
+  "mandatory": false,
+  "regrasUrl": "https://SEU-USUARIO.github.io/ifood-compensa-ota/regras.json"
+}

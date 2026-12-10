@@ -1,0 +1,8 @@
+{
+  "versao": 1,
+  "minReaisPorKm": 1.5,
+  "minReaisPorHora": 20.0,
+  "maxKmBike": 5.0,
+  "maxTempoMin": 40,
+  "minReaisPorKmRejeitar": 1.0
+}
